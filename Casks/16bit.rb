@@ -1,8 +1,9 @@
 cask "16bit" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.99.30001"
-  # Update sha256 after the first macOS assets land in 16bitReleases.
+  version "1.99.30002-beta"
+  # arm64 zip not published yet (local build was Intel-only); checksum for intel:
+  # 66dca5ab7c0989ad2ffa5e05a8570086362b294b6b27abf1b165c141c9470f81
   sha256 :no_check
 
   url "https://github.com/16bit-xyz/16bitReleases/releases/download/#{version}/16bit-darwin-#{arch}-#{version}.zip",
