@@ -1,9 +1,9 @@
 cask "16bit" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.99.30003-beta"
+  version "1.99.30004-beta"
   # arm64 zip not published yet (local build was Intel-only); checksum for intel:
-  # 92d5b4f3e36bc00167d38449e0962a80213d150edd3e07ec1e5f31532eb889b7
+  # 414c1950ee5f6fb52b777d4b83ea6353955036c41b310ffe11087c093272c38d
   sha256 :no_check
 
   url "https://github.com/16bit-xyz/16bitReleases/releases/download/#{version}/16bit-darwin-#{arch}-#{version}.zip",
