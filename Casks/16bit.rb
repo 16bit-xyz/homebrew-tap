@@ -3,7 +3,7 @@ cask "16bit" do
 
   version "1.99.30004-beta"
   # arm64 zip not published yet (local build was Intel-only); checksum for intel:
-  # c6c5539690037a43e9143b15635f1c16e2092a4955fa6c9fddb378f25d2c5746
+  # a882519019dccc84431d0a963d2c9043979a55f976e2760842512412c06f9500
   sha256 :no_check
 
   url "https://github.com/16bit-xyz/16bitReleases/releases/download/#{version}/16bit-darwin-#{arch}-#{version}.zip",
